@@ -118,7 +118,7 @@
     "vitepress": "^1.6.4",
     "vitepress-plugin-group-icons": "^1.8.2",
     "vitepress-plugin-llms": "^1.16.0",
-    "vitest": "^3.2.7",
+    "vitest": "^4.1.12",
     "vue": "^3.5.48"
   }
 }

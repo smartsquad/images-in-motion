@@ -8,6 +8,7 @@ All notable changes to this project are documented here. The format follows [Kee
 
 - Updated happy-dom to 21.0.4.
 - Updated the compatible Vue, React, Vite, GSAP and documentation dependencies.
+- Updated vitest to 4.1.12.
 
 ## [1.0.2] - TODO
 
